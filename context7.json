@@ -1,0 +1,13 @@
+{
+  "url": "https://context7.com/founden-bot/llm-suprsonic",
+  "projectTitle": "llm-suprsonic",
+  "description": "Timed YouTube and TikTok captions, video download, and transcription plugin for Simon Willison's llm CLI backed by Suprsonic.",
+  "folders": [
+    "."
+  ],
+  "excludeFolders": [
+    "node_modules",
+    ".pytest_cache",
+    "__pycache__"
+  ]
+}
