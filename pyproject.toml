@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "llm-suprsonic"
+version = "0.1.1"
+description = "Read timestamped YouTube and TikTok captions as LLM fragments, agent tools or plain text. Preview without a key."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = ["llm>=0.38", "suprsonic>=0.3.25", "httpx", "click"]
+keywords = ["llm", "llm-plugin", "youtube", "tiktok", "transcript", "captions", "subtitles", "agent-tools"]
+
+[project.entry-points.llm]
+suprsonic = "llm_suprsonic"
+
+[project.urls]
+Source = "https://github.com/founden-bot/llm-suprsonic"
+Issues = "https://github.com/founden-bot/llm-suprsonic/issues"
+Homepage = "https://suprsonic.ai/youtube-transcript?utm_source=llm-suprsonic&utm_medium=pypi"
+Documentation = "https://suprsonic.ai/apis/video-info?utm_source=llm-suprsonic&utm_medium=pypi"
